@@ -8,8 +8,8 @@ export type SeasonFormat = 'split' | 'calendar'
 /** FM24's first playable season. */
 export const FIRST_SEASON_YEAR = 2023
 
-/** How far ahead the picker goes - long enough to outlast any save. */
-export const SEASON_YEARS = 40
+/** How far ahead the picker goes (2023-2122) - long enough to outlast any save. */
+export const SEASON_YEARS = 100
 
 export const seasonLabel = (startYear: number, format: SeasonFormat = 'split'): string =>
   format === 'calendar'
